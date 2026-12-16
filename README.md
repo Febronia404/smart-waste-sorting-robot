@@ -68,37 +68,9 @@ The default centre is 135 degrees. Saving a centre outside 45-135 prints a warni
 
 Every loop prints the score of each label and the current mode (`idle`, `confirming` or `waiting-empty`). Each confirmed sort prints the class, the direction and the running can and plastic counts.
 
-## Bill of materials
+## Components and cost
 
-Prices in EGP, as listed on the supplier invoice.
-
-| Item | Qty | Unit price | Total |
-| --- | --- | --- | --- |
-| ESP32-CAM | 1 | 500.00 | 500.00 |
-| FTDI converter | 1 | 140.00 | 140.00 |
-| Servo motor SG-90 | 3 | 75.00 | 225.00 |
-| Jumper wires | 60 | 0.75 | 45.00 |
-| OLED 0.96 | 1 | 145.00 | 145.00 |
-| Large breadboard | 1 | 35.00 | 35.00 |
-| USB cable | 1 | 20.00 | 20.00 |
-| Capacitor 470uF | 2 | 2.50 | 5.00 |
-| Vodafone Cash service fee | 1 | 10.00 | 10.00 |
-| **Total** | | | **1,125.00** |
-
-Supplier Gold Tronics, invoice 500751, dated 28-11-2026: [docs/invoice-500751.pdf](docs/invoice-500751.pdf).
-
-### Additional purchases (not on the invoice)
-
-| Item | Amount |
-| --- | --- |
-| Servo MG995 | 155.00 |
-| Box and packaging | 400.00 |
-| Super glue | 110.00 |
-| **Total** | **665.00** |
-
-Combined project cost: 1,790.00 EGP (invoice 1,125.00 + additional 665.00).
-
-Screenshot of the chat listing these purchases: [docs/additional-purchases.png](docs/additional-purchases.png).
+The full components and cost list is in [docs/components-and-cost.md](docs/components-and-cost.md).
 
 ## Credits
 
