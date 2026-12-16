@@ -6,7 +6,7 @@
 
 An ESP32-CAM classifies what it sees and moves a servo to sort **cans to the left** and **plastic to the right**. When neither class is confirmed, the servo stays at its saved centre.
 
-[How it works](#how-it-works) · [Hardware & wiring](#hardware-and-wiring) · [Firmware & setup](#firmware-and-setup) · [Cost sheet](#components-and-cost)
+[How it works](#how-it-works) · [Hardware & wiring](#hardware-and-wiring) · [Firmware & setup](#firmware-and-setup) · [Media](#media) · [Cost sheet](#components-and-cost)
 
 ## How it works
 
@@ -51,6 +51,51 @@ This illustrates the `s` calibration command. A normal sort moves in only the di
 
 ## Firmware and setup
 
+### Inside the firmware
+
+The servo uses GPIO 13. The sketch offsets a nominal 90° by 45° to get its default centre, then loads the saved calibration at startup. Positive turns go left and negative turns go right.
+
+```cpp
+#define SERVO_PIN 13
+
+// Default center (used only if nothing has been saved yet).
+static const int MAIN_CENTER_ANGLE = 90;
+static const int CENTER_OFFSET_DEG = 45;
+static const int DEFAULT_CENTER    = MAIN_CENTER_ANGLE + CENTER_OFFSET_DEG;  // 135
+
+// The real center: loaded from flash at boot, changed with the k key.
+static int CENTER_ANGLE = DEFAULT_CENTER;
+
+// Relative turns from the center. Positive = LEFT, negative = RIGHT.
+static const int CAN_TURN_DEG     =  45;
+static const int PLASTIC_TURN_DEG = -45;
+```
+
+[Open the full sketch](firmware/waste_detection_sorter/waste_detection_sorter.ino)
+
+### Repository map
+
+```text
+smart-waste-sorting-robot/
+├── README.md
+├── firmware/
+│   └── waste_detection_sorter/
+│       └── waste_detection_sorter.ino
+└── docs/
+    ├── components-and-cost.md
+    ├── components-and-cost.pdf
+    ├── project-banner.svg
+    ├── servo-signal.svg
+    ├── servo-sweep.svg
+    ├── sort-flow.svg
+    ├── wiring-3d.pdf
+    ├── wiring-3d.png
+    ├── wiring-top-down.pdf
+    └── wiring-top-down.png
+```
+
+### Build and run
+
 1. Open [`waste_detection_sorter.ino`](firmware/waste_detection_sorter/waste_detection_sorter.ino) in Arduino IDE. Install the Espressif ESP32 board package and the Edge Impulse Arduino export `waste_detection_inferencing` **v1.0.5**; the sketch includes `waste_detection_inferencing.h`.
 2. Select the board settings below and compile. Use the FTDI adapter to upload in the ESP32-CAM's serial bootloader mode, then restart the board in normal boot mode.
 3. Open Serial Monitor at **115200 baud**. Set and save the servo centre before running the sorter. The log shows label scores, confirmation state and the running sort counts.
@@ -80,6 +125,30 @@ This illustrates the `s` calibration command. A normal sort moves in only the di
 | `s` | Try both turns, returning to centre after each |
 
 The firmware warns when the saved centre is outside 45°–135° because a turn may be clipped.
+
+</details>
+
+<details>
+<summary>What the serial log is telling you</summary>
+
+| State | What the firmware is doing |
+| --- | --- |
+| `idle` | Waiting for a valid top label |
+| `confirming` | Counting consecutive frames with the same valid top label |
+| `waiting-empty` | Waiting to rearm after a sort |
+
+The scores on each line are the model's confidence for that frame. The can and plastic counters increase when the firmware confirms a sort; they do not measure whether the item physically landed in the bin.
+
+</details>
+
+## Media
+
+The wiring illustrations are design references. Build photos and demo footage can go here when available.
+
+<details>
+<summary>Open the angled 3D wiring view</summary>
+
+<a href="docs/wiring-3d.pdf"><img src="docs/wiring-3d.png" alt="Angled 3D wiring reference with Arabic part labels" width="490"></a>
 
 </details>
 
