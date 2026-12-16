@@ -6,7 +6,9 @@
 
 ![ESP32-CAM](https://img.shields.io/badge/Hardware-ESP32--CAM-195D50) ![Arduino](https://img.shields.io/badge/Firmware-Arduino-195D50) ![Edge Impulse](https://img.shields.io/badge/Model-Edge%20Impulse-195D50) ![C++](https://img.shields.io/badge/Language-C%2B%2B-A56A24)
 
-An ESP32-CAM classifies what it sees and moves a servo to sort **cans to the left** and **plastic to the right**. When neither class is confirmed, the servo stays at its saved centre.
+## About
+
+This course project pairs an ESP32-CAM with an Edge Impulse image classifier and an SG-90 servo. When the firmware confirms a class across three frames, it directs cans to the left and plastic to the right, then returns the servo to its saved centre. AIP Team built the project for Introduction to Computer Vision and Robotics 2027 at the Faculty of Artificial Intelligence, Kafrelsheikh University.
 
 [How it works](#how-it-works) · [Hardware & wiring](#hardware-and-wiring) · [Firmware & setup](#firmware-and-setup) · [Media](#media) · [Cost sheet](#components-and-cost)
 
