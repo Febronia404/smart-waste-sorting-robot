@@ -164,7 +164,7 @@ A plastic bottle stands on the gate. As the gate tilts, the bottle drops out of 
 
 <img src="docs/media/drink-can.gif" alt="A soft drink can standing on the gate of the cardboard sorter, then falling into the box as the gate opens" width="300">
 
-A soft drink can stands on the gate, then falls into the box below. [Full clip (MP4)](docs/media/drink-can.mp4)
+A soft drink can stands on the gate. As the gate tips right, the can is sorted to the right. [Full clip (MP4)](docs/media/drink-can.mp4)
 
 ### Build photos
 
