@@ -164,13 +164,16 @@ The scores on each line are the model's confidence for that frame. The can and p
 
 Footage and photos from the working prototype. Each loop is trimmed to a single sort, and the full clip is linked underneath.
 
-<img src="docs/media/plastic-bottle.gif" alt="A plastic bottle standing on the gate of the cardboard sorter, then dropping out of view as the gate tilts" width="300">
-
-A plastic bottle stands on the gate. As the gate tilts, the bottle drops out of view. [Full clip (MP4)](docs/media/plastic-bottle.mp4)
-
-<img src="docs/media/drink-can.gif" alt="A soft drink can standing on the gate of the cardboard sorter, then the gate tips right and the can is sorted to the right" width="300">
-
-A soft drink can stands on the gate. As the gate tips right, the can is sorted to the right. [Full clip (MP4)](docs/media/drink-can.mp4)
+<table>
+<tr>
+<td align="center"><img src="docs/media/plastic-bottle.gif" alt="A plastic bottle standing on the gate of the cardboard sorter, then dropping out of view as the gate tilts" width="300"></td>
+<td align="center"><img src="docs/media/drink-can.gif" alt="A soft drink can standing on the gate of the cardboard sorter, then the gate tips right and the can is sorted to the right" width="300"></td>
+</tr>
+<tr>
+<td align="center">A plastic bottle stands on the gate. As the gate tilts, the bottle drops out of view.<br><a href="docs/media/plastic-bottle.mp4">Full clip (MP4)</a></td>
+<td align="center">A soft drink can stands on the gate. As the gate tips right, the can is sorted to the right.<br><a href="docs/media/drink-can.mp4">Full clip (MP4)</a></td>
+</tr>
+</table>
 
 ### Build photos
 
