@@ -88,6 +88,14 @@ smart-waste-sorting-robot/
 └── docs/
     ├── components-and-cost.md
     ├── components-and-cost.pdf
+    ├── media/
+    │   ├── build-1.jpg
+    │   ├── build-2.jpg
+    │   ├── build-3.jpg
+    │   ├── drink-can.gif
+    │   ├── drink-can.mp4
+    │   ├── plastic-bottle.gif
+    │   └── plastic-bottle.mp4
     ├── project-banner.svg
     ├── servo-signal.svg
     ├── servo-sweep.svg
@@ -148,7 +156,30 @@ The scores on each line are the model's confidence for that frame. The can and p
 
 ## Media
 
-The wiring illustrations are design references. Build photos and demo footage can go here when available.
+Footage and photos from the working prototype. Each loop is trimmed to a single sort, and the full clip is linked underneath.
+
+<img src="docs/media/plastic-bottle.gif" alt="A plastic bottle standing on the gate of the cardboard sorter, then dropping out of view as the gate tilts" width="300">
+
+A plastic bottle stands on the gate. As the gate tilts, the bottle drops out of view. [Full clip (MP4)](docs/media/plastic-bottle.mp4)
+
+<img src="docs/media/drink-can.gif" alt="A soft drink can standing on the gate of the cardboard sorter, then falling into the box as the gate opens" width="300">
+
+A soft drink can stands on the gate, then falls into the box below. [Full clip (MP4)](docs/media/drink-can.mp4)
+
+### Build photos
+
+<table>
+<tr>
+<td><img src="docs/media/build-1.jpg" alt="Looking down into the cardboard sorter: the black chute flap and the servo mounted at the front of the box" width="250"></td>
+<td><img src="docs/media/build-2.jpg" alt="The ESP32-CAM camera board mounted on top of a wooden post, with jumper leads running down to the breadboard" width="250"></td>
+<td><img src="docs/media/build-3.jpg" alt="Breadboard and ESP32 board wired on the wooden post, with a three-cell battery holder below them" width="250"></td>
+</tr>
+<tr>
+<td>Inside the box: the chute flap and the servo mounted at the front.</td>
+<td>The ESP32-CAM on its wooden post above the chute.</td>
+<td>Breadboard, ESP32 board and the battery holder on the same post.</td>
+</tr>
+</table>
 
 <details>
 <summary>Open the angled 3D wiring view</summary>
@@ -164,3 +195,4 @@ The wiring illustrations are design references. Build photos and demo footage ca
 ## Credits
 
 **AIP Team** · Intro to Computer Vision and Robotics course project.
+
