@@ -81,6 +81,7 @@ static const int PLASTIC_TURN_DEG = -45;
 
 ```text
 smart-waste-sorting-robot/
+├── .gitignore
 ├── README.md
 ├── firmware/
 │   └── waste_detection_sorter/
@@ -97,8 +98,10 @@ smart-waste-sorting-robot/
     │   ├── plastic-bottle.gif
     │   └── plastic-bottle.mp4
     ├── project-banner.svg
+    ├── README.md
     ├── servo-signal.svg
     ├── servo-sweep.svg
+    ├── setup.md
     ├── sort-flow.svg
     ├── sorting-sequence.gif
     ├── wiring-3d.pdf
@@ -112,6 +115,8 @@ smart-waste-sorting-robot/
 1. Open [`waste_detection_sorter.ino`](firmware/waste_detection_sorter/waste_detection_sorter.ino) in Arduino IDE. Install the Espressif ESP32 board package and the Edge Impulse Arduino export `waste_detection_inferencing` **v1.0.5**; the sketch includes `waste_detection_inferencing.h`.
 2. Select the board settings below and compile. Use the FTDI adapter to upload in the ESP32-CAM's serial bootloader mode, then restart the board in normal boot mode.
 3. Open Serial Monitor at **115200 baud**. Set and save the servo centre before running the sorter. The log shows label scores, confirmation state and the running sort counts.
+
+Step-by-step setup and troubleshooting: [docs/setup.md](docs/setup.md).
 
 <details>
 <summary>Arduino IDE settings</summary>
@@ -195,4 +200,3 @@ A soft drink can stands on the gate. As the gate tips right, the can is sorted t
 ## Credits
 
 **AIP Team** · Intro to Computer Vision and Robotics course project.
-
