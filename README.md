@@ -162,7 +162,7 @@ Footage and photos from the working prototype. Each loop is trimmed to a single 
 
 A plastic bottle stands on the gate. As the gate tilts, the bottle drops out of view. [Full clip (MP4)](docs/media/plastic-bottle.mp4)
 
-<img src="docs/media/drink-can.gif" alt="A soft drink can standing on the gate of the cardboard sorter, then falling into the box as the gate opens" width="300">
+<img src="docs/media/drink-can.gif" alt="A soft drink can standing on the gate of the cardboard sorter, then the gate tips right and the can is sorted to the right" width="300">
 
 A soft drink can stands on the gate. As the gate tips right, the can is sorted to the right. [Full clip (MP4)](docs/media/drink-can.mp4)
 
