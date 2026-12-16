@@ -1,6 +1,8 @@
 # Smart Waste Sorting Robot
 
-<img src="docs/project-banner.svg" alt="Smart Waste Sorting Robot: an illustrated camera watches over a two-way sorting bin" width="880">
+<img src="docs/sorting-sequence.gif" alt="Animated illustration: the ESP32-CAM identifies a can and a bottle, and the servo directs them into the left and right compartments" width="960">
+
+*Illustration of the sorting logic, not a recording of the build.*
 
 ![ESP32-CAM](https://img.shields.io/badge/Hardware-ESP32--CAM-195D50) ![Arduino](https://img.shields.io/badge/Firmware-Arduino-195D50) ![Edge Impulse](https://img.shields.io/badge/Model-Edge%20Impulse-195D50) ![C++](https://img.shields.io/badge/Language-C%2B%2B-A56A24)
 
@@ -88,6 +90,7 @@ smart-waste-sorting-robot/
     ├── servo-signal.svg
     ├── servo-sweep.svg
     ├── sort-flow.svg
+    ├── sorting-sequence.gif
     ├── wiring-3d.pdf
     ├── wiring-3d.png
     ├── wiring-top-down.pdf
