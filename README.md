@@ -199,9 +199,8 @@ Footage and photos from the working prototype. Each loop is trimmed to a single 
 
 ## Components and cost
 
-**2,050.00 EGP recorded total.** [Print-ready cost sheet (PDF)](docs/components-and-cost.pdf) · [Itemised table](docs/components-and-cost.md)
+**1,825.00 EGP recorded total.** [Print-ready cost sheet (PDF)](docs/components-and-cost.pdf) · [Itemised table](docs/components-and-cost.md)
 
 ## Credits
 
 **AIP Team** · Intro to Computer Vision and Robotics course project.
-
